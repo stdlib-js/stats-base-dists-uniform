@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-12-11)
 
 <section class="commits">
 
@@ -12,6 +12,9 @@
 
 <details>
 
+-   [`2433a44`](https://github.com/stdlib-js/stdlib/commit/2433a44e7d8efd2df3d90c094881ca8fe7fd3f3b) - **docs:** update examples [(#17335)](https://github.com/stdlib-js/stdlib/pull/17335) _(by stdlib-bot)_
+-   [`5912df8`](https://github.com/stdlib-js/stdlib/commit/5912df8bf62b09496e379dfb505ad3c1ad48fb0c) - **docs:** fix negative zero return annotations in `stats/base/dists/*` [(#17007)](https://github.com/stdlib-js/stdlib/pull/17007) _(by Philipp Burckhardt)_
+-   [`52a65e4`](https://github.com/stdlib-js/stdlib/commit/52a65e4dfc26c8cb1b3cf4e920d5e5665f07a784) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/mean` [(#16853)](https://github.com/stdlib-js/stdlib/pull/16853) _(by Kartik)_
 -   [`d808dba`](https://github.com/stdlib-js/stdlib/commit/d808dba488c69f9eada1f377780a5da1cf889159) - **docs:** update description [(#16343)](https://github.com/stdlib-js/stdlib/pull/16343) _(by stdlib-bot)_
 -   [`ad8f864`](https://github.com/stdlib-js/stdlib/commit/ad8f864672ca42594a6d382b0c23e4d9f77e6c52) - **docs:** update descriptions [(#16336)](https://github.com/stdlib-js/stdlib/pull/16336) _(by Philipp Burckhardt)_
 -   [`8f62240`](https://github.com/stdlib-js/stdlib/commit/8f622403b8f6ff3781a17dc7ceb077e341e91aa3) - **docs:** clean-up [(#16084)](https://github.com/stdlib-js/stdlib/pull/16084) _(by Philipp Burckhardt)_
@@ -49,12 +52,13 @@
 
 ### Contributors
 
-A total of 7 people contributed to this release. Thank you to the following contributors:
+A total of 8 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
 -   Devansh Patel
 -   Karan Anand
+-   Kartik
 -   LZYCODEr
 -   Philipp Burckhardt
 -   anee3
