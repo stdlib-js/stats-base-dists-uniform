@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-12)
 
 <section class="commits">
 
@@ -12,6 +12,10 @@
 
 <details>
 
+-   [`1eea307`](https://github.com/stdlib-js/stdlib/commit/1eea30733fdc99c0b0ebbf8d6e908a18084657b6) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/median` [(#17378)](https://github.com/stdlib-js/stdlib/pull/17378) _(by Ippili Chinmayi)_
+-   [`00c96bd`](https://github.com/stdlib-js/stdlib/commit/00c96bdcc0f727de1382caaa344ddae133cce5db) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/cdf` [(#17371)](https://github.com/stdlib-js/stdlib/pull/17371) _(by Razeen Shaheed)_
+-   [`8cb8826`](https://github.com/stdlib-js/stdlib/commit/8cb8826511c8816a82e3778db60ca5532d0748b0) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/entropy` [(#17372)](https://github.com/stdlib-js/stdlib/pull/17372) _(by Razeen Shaheed)_
+-   [`b7fb221`](https://github.com/stdlib-js/stdlib/commit/b7fb221006e1bbc864b1598735d9dad4fa0267f5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/kurtosis` [(#17373)](https://github.com/stdlib-js/stdlib/pull/17373) _(by Razeen Shaheed)_
 -   [`2433a44`](https://github.com/stdlib-js/stdlib/commit/2433a44e7d8efd2df3d90c094881ca8fe7fd3f3b) - **docs:** update examples [(#17335)](https://github.com/stdlib-js/stdlib/pull/17335) _(by stdlib-bot)_
 -   [`5912df8`](https://github.com/stdlib-js/stdlib/commit/5912df8bf62b09496e379dfb505ad3c1ad48fb0c) - **docs:** fix negative zero return annotations in `stats/base/dists/*` [(#17007)](https://github.com/stdlib-js/stdlib/pull/17007) _(by Philipp Burckhardt)_
 -   [`52a65e4`](https://github.com/stdlib-js/stdlib/commit/52a65e4dfc26c8cb1b3cf4e920d5e5665f07a784) - **refactor:** use `constants/float64/nan` in `stats/base/dists/uniform/mean` [(#16853)](https://github.com/stdlib-js/stdlib/pull/16853) _(by Kartik)_
@@ -52,15 +56,17 @@
 
 ### Contributors
 
-A total of 8 people contributed to this release. Thank you to the following contributors:
+A total of 10 people contributed to this release. Thank you to the following contributors:
 
 -   Aryan kumar
 -   Athan Reines
 -   Devansh Patel
+-   Ippili Chinmayi
 -   Karan Anand
 -   Kartik
 -   LZYCODEr
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   anee3
 
 </section>
